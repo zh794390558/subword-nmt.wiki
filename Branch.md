@@ -1,1 +1,1 @@
-`dev` is for chinese data bpe usage test
+`dev` branch is for chinese data bpe usage test
